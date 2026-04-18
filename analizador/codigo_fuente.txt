@@ -1,0 +1,5 @@
+si x1 && var2 || sino
+para i 3.14 + 10
+variable1 * 2
+x / y
+@error 10. &&& +++
